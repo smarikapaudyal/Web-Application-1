@@ -74,4 +74,3 @@ dt, dd { display: inline; }
 @media (max-width: 767px) {
     .right { border-left: none; border-top: 10px solid #c4c4c4; }
 }
-}
