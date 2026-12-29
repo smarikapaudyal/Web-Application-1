@@ -10,7 +10,7 @@ A web page built with semantic HTML5, CSS(Flexbox, Grid, media queries) and Boot
 - Image and video
 
 ##  Project Structure
-```
+
 ├── index.html
 ├── style.css
 ├── assets/
