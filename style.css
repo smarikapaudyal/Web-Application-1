@@ -1,0 +1,76 @@
+h1 { font-size: 1.7rem; margin: 0; }
+h2 { font-size: 1.4rem; }
+
+.logo {
+    display: inline-block;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    background-color: #9b45e8;
+    color: white;
+    font-size: 1rem;
+    line-height: 2rem;
+    text-align: center;
+}
+
+/* Grey bar above each part of the page */
+.band { border-top: 10px solid #c4c4c4; }
+
+/* Top two columns */
+.left { padding: 0 1rem 2rem; }
+.right {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 3rem;
+    align-content: start;
+    padding: 0 1rem;
+    border-left: 10px solid #c4c4c4;
+}
+.table-section { grid-column: 1 / -1; max-width: 29rem; }
+dt, dd { display: inline; }
+
+.details-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    max-width: 29rem;
+    margin: 2rem auto 0;
+}
+.details-form input { padding: 0.3rem 0.7rem; border: 1px solid #999; }
+.details-form button {
+    align-self: center;
+    width: 40%;
+    padding: 0.4rem;
+    margin-top: 0.7rem;
+    border: none;
+    background-color: #9b45e8;
+    color: white;
+}
+.details-form button:hover { background-color: #6b2bb0; }
+
+/* Box model: content, padding, border, margin */
+.box {
+    max-width: 34rem;
+    height: 16rem;
+    margin: 3rem auto 6rem;
+    padding: 2.5rem 2rem;
+    border: 1px solid black;
+    text-align: left;
+    font-size: 0.75rem;
+}
+
+/* Image and video side by side */
+.media {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    padding: 0 1rem 2rem;
+}
+.media h2 { width: 100%; text-align: center; }
+.media img, .media video { width: 25rem; max-width: 100%; }
+
+/* Phones: columns stack, so remove the middle bar */
+@media (max-width: 767px) {
+    .right { border-left: none; border-top: 10px solid #c4c4c4; }
+}
