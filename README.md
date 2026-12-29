@@ -9,11 +9,13 @@ A web page built with semantic HTML5, CSS(Flexbox, Grid, media queries) and Boot
 - Bootstrap form
 - Image and video
 
-##  Project Structure
 
+## 📁 Project Structure
+```
 ├── index.html
 ├── style.css
 ├── assets/
 │   ├── sample_img.jpg
 │   └── sample_vid.mp4
 └── README.md
+```
