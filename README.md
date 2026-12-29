@@ -17,5 +17,3 @@ A web page built with semantic HTML5, CSS(Flexbox, Grid, media queries) and Boot
 │   ├── sample_img.jpg
 │   └── sample_vid.mp4
 └── README.md
-
-```
